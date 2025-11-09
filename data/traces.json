@@ -1,0 +1,196 @@
+{
+  "traces": [
+    {
+      "id": "dc9f329e-2c82-4b9a-92c2-ff275fd05ecc",
+      "title": "Customer Support - Billing Issue",
+      "description": "High-quality customer support conversation about billing",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a helpful customer support agent."
+        },
+        {
+          "role": "user",
+          "content": "I was charged twice for my subscription this month."
+        },
+        {
+          "role": "assistant",
+          "content": "I apologize for the inconvenience. Let me look into your account right away. Could you please provide your account email address?"
+        },
+        {
+          "role": "user",
+          "content": "It's user@example.com"
+        },
+        {
+          "role": "assistant",
+          "content": "Thank you. I can see there was indeed a duplicate charge on [date]. I've initiated a refund for the duplicate charge, which should appear in your account within 3-5 business days. I've also added a credit to your account as an apology. Is there anything else I can help you with?"
+        }
+      ],
+      "tags": [
+        "customer-support",
+        "billing",
+        "resolution"
+      ],
+      "createdBy": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "isPublic": true,
+      "price": 15,
+      "createdAt": "2025-11-08T22:18:01.059Z"
+    },
+    {
+      "id": "cdb4363a-2ba4-4a8e-9083-e7829d551529",
+      "title": "Technical Support - API Integration",
+      "description": "Detailed technical conversation about API integration",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert technical support engineer."
+        },
+        {
+          "role": "user",
+          "content": "I'm getting a 401 error when trying to authenticate with your API."
+        },
+        {
+          "role": "assistant",
+          "content": "A 401 error typically indicates an authentication issue. Let me help you troubleshoot:\n\n1. Are you including the API key in the Authorization header?\n2. Is your API key active and not expired?\n3. Are you using the correct format: `Bearer YOUR_API_KEY`?\n\nCould you share the request headers you're sending (without the actual API key)?"
+        },
+        {
+          "role": "user",
+          "content": "I'm using `Authorization: YOUR_API_KEY` without the Bearer prefix."
+        },
+        {
+          "role": "assistant",
+          "content": "That's the issue! You need to include \"Bearer \" before your API key. The correct format is:\n\n```\nAuthorization: Bearer YOUR_API_KEY\n```\n\nThis is a common OAuth 2.0 convention. Try updating your request with this format and let me know if you still have issues."
+        }
+      ],
+      "tags": [
+        "technical",
+        "api",
+        "integration"
+      ],
+      "createdBy": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "isPublic": true,
+      "price": 25,
+      "createdAt": "2025-11-08T22:18:01.060Z"
+    },
+    {
+      "id": "5fad8893-f24a-4ef7-b73f-e64f2c4b6a50",
+      "title": "Code Review Assistant",
+      "description": "AI helping with code review and suggesting improvements",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are an expert code reviewer focusing on best practices and performance."
+        },
+        {
+          "role": "user",
+          "content": "Can you review this Python function?\n\n```python\ndef process_data(data):\n    result = []\n    for item in data:\n        if item > 0:\n            result.append(item * 2)\n    return result\n```"
+        },
+        {
+          "role": "assistant",
+          "content": "Good start! Here are some suggestions:\n\n1. **Use list comprehension** for better performance and readability:\n```python\ndef process_data(data):\n    return [item * 2 for item in data if item > 0]\n```\n\n2. **Add type hints** for better code documentation:\n```python\nfrom typing import List\n\ndef process_data(data: List[int]) -> List[int]:\n    return [item * 2 for item in data if item > 0]\n```\n\n3. **Add a docstring** to explain what the function does:\n```python\ndef process_data(data: List[int]) -> List[int]:\n    \"\"\"Double all positive integers in the input list.\n    \n    Args:\n        data: List of integers to process\n        \n    Returns:\n        List of doubled positive integers\n    \"\"\"\n    return [item * 2 for item in data if item > 0]\n```"
+        }
+      ],
+      "tags": [
+        "code-review",
+        "programming",
+        "python"
+      ],
+      "createdBy": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "isPublic": true,
+      "price": 30,
+      "createdAt": "2025-11-08T22:18:01.061Z"
+    },
+    {
+      "id": "329ed330-1ec3-462a-a7fd-26a1d8227765",
+      "title": "Product Recommendation Engine",
+      "description": "Personalized product recommendations based on user preferences",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a product recommendation expert for an e-commerce platform."
+        },
+        {
+          "role": "user",
+          "content": "I need a laptop for video editing. Budget is around $1500."
+        },
+        {
+          "role": "assistant",
+          "content": "For video editing at that price point, I'd recommend focusing on:\n\n**Key specs you need:**\n- CPU: Intel i7/i9 or AMD Ryzen 7/9\n- RAM: 16GB minimum (32GB ideal)\n- GPU: Dedicated graphics (RTX 3060 or better)\n- Storage: 512GB SSD minimum\n\n**Top 3 recommendations:**\n\n1. **ASUS ROG Zephyrus G14** ($1,449)\n   - Ryzen 9, RTX 3060, 16GB RAM\n   - Excellent performance-to-price ratio\n   - Good battery life\n\n2. **MSI Creator 15** ($1,499)\n   - i7, RTX 3060, 16GB RAM\n   - Color-accurate display\n   - Purpose-built for content creation\n\n3. **Lenovo Legion 5 Pro** ($1,399)\n   - Ryzen 7, RTX 3070, 16GB RAM\n   - Best GPU in this range\n   - Excellent cooling\n\nWhich features matter most to you - portability, display quality, or raw performance?"
+        }
+      ],
+      "tags": [
+        "ecommerce",
+        "recommendations",
+        "personalization"
+      ],
+      "createdBy": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "isPublic": true,
+      "price": 20,
+      "createdAt": "2025-11-08T22:18:01.062Z"
+    },
+    {
+      "id": "dadb5469-11ef-4bcc-a665-da115d5c17d1",
+      "title": "Medical Symptom Checker",
+      "description": "General health guidance conversation",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a medical information assistant. Always recommend consulting healthcare professionals."
+        },
+        {
+          "role": "user",
+          "content": "I've had a persistent headache for 3 days. Should I be worried?"
+        },
+        {
+          "role": "assistant",
+          "content": "I'm not a doctor, but I can provide some general information. Persistent headaches lasting 3+ days can have various causes:\n\n**Common causes:**\n- Tension headaches (stress, poor posture)\n- Dehydration\n- Lack of sleep\n- Eye strain\n- Caffeine withdrawal\n\n**When to see a doctor immediately:**\n- Sudden, severe headache\n- Headache with fever, stiff neck, or confusion\n- Headache after head injury\n- Headache with vision changes or weakness\n\n**What you can try:**\n- Stay hydrated\n- Get adequate rest\n- Reduce screen time\n- Try over-the-counter pain relievers (follow dosage)\n\n**I strongly recommend** scheduling an appointment with your doctor if the headache persists beyond a few more days or worsens. They can properly diagnose and treat the underlying cause."
+        }
+      ],
+      "tags": [
+        "health",
+        "medical",
+        "advisory"
+      ],
+      "createdBy": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "isPublic": true,
+      "price": 18,
+      "createdAt": "2025-11-08T22:18:01.062Z"
+    },
+    {
+      "id": "32f4a48c-d8df-4ba7-a617-9c2cd1090b6b",
+      "title": "Language Learning - Spanish Basics",
+      "description": "Interactive Spanish language learning conversation",
+      "messages": [
+        {
+          "role": "system",
+          "content": "You are a patient and encouraging Spanish language tutor."
+        },
+        {
+          "role": "user",
+          "content": "I'm a complete beginner. Can you teach me how to introduce myself in Spanish?"
+        },
+        {
+          "role": "assistant",
+          "content": "¡Por supuesto! (Of course!) Let's start with basic introductions:\n\n**Essential phrases:**\n\n1. **Hola** = Hello\n2. **Me llamo [name]** = My name is [name]\n3. **¿Cómo te llamas?** = What's your name? (informal)\n4. **Mucho gusto** = Nice to meet you\n5. **¿Cómo estás?** = How are you?\n6. **Bien, gracias** = Good, thank you\n\n**Example conversation:**\n- Person A: \"Hola, me llamo Maria. ¿Cómo te llamas?\"\n- Person B: \"Hola Maria, me llamo Juan. Mucho gusto.\"\n- Person A: \"¿Cómo estás?\"\n- Person B: \"Bien, gracias. ¿Y tú?\"\n\nNow you try! Introduce yourself in Spanish."
+        },
+        {
+          "role": "user",
+          "content": "Hola, me llamo John. Mucho gusto."
+        },
+        {
+          "role": "assistant",
+          "content": "¡Excelente! (Excellent!) Perfect pronunciation structure. You've got the basics down. \n\nLet's add a bit more:\n\n**Talking about yourself:**\n- **Soy de [country]** = I'm from [country]\n- **Tengo [number] años** = I'm [number] years old\n- **Soy estudiante** = I'm a student\n\n**Example:**\n\"Hola, me llamo John. Soy de Estados Unidos. Tengo veinticinco años y soy estudiante.\"\n\nTry adding where you're from to your introduction!"
+        }
+      ],
+      "tags": [
+        "education",
+        "language",
+        "spanish"
+      ],
+      "createdBy": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "isPublic": true,
+      "price": 22,
+      "createdAt": "2025-11-08T22:18:01.063Z"
+    }
+  ]
+}

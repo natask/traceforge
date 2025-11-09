@@ -1,0 +1,44 @@
+{
+  "projects": [
+    {
+      "id": "accb9b7b-1b56-4d8b-af14-0d1ba6eb3b4d",
+      "name": "Customer Support AI",
+      "description": "Training data for customer support chatbot",
+      "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop",
+      "traceIds": [],
+      "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "createdAt": "2025-11-08T22:18:01.064Z",
+      "updatedAt": "2025-11-08T22:18:01.064Z"
+    },
+    {
+      "id": "ff2a3cd2-ec16-4755-a5fd-e2535484e46f",
+      "name": "Code Assistant Fine-tune",
+      "description": "Dataset for programming assistant model",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=300&fit=crop",
+      "traceIds": [],
+      "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "createdAt": "2025-11-08T22:18:01.065Z",
+      "updatedAt": "2025-11-08T22:18:01.065Z"
+    },
+    {
+      "id": "642422f3-b35f-4773-b912-aed2b5f200a1",
+      "name": "E-commerce Recommendations",
+      "description": "Product recommendation training data",
+      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
+      "traceIds": [],
+      "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "createdAt": "2025-11-08T22:18:01.067Z",
+      "updatedAt": "2025-11-08T22:18:01.067Z"
+    },
+    {
+      "id": "a4541915-1c36-4b33-89ac-171e2410a3b8",
+      "name": "Education Platform Data",
+      "description": "Language learning and tutoring conversations",
+      "imageUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop",
+      "traceIds": [],
+      "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "createdAt": "2025-11-08T22:18:01.068Z",
+      "updatedAt": "2025-11-08T22:18:01.068Z"
+    }
+  ]
+}

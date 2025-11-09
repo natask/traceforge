@@ -1,0 +1,14 @@
+{
+  "users": [
+    {
+      "id": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "email": "demo@traceforge.com",
+      "name": "Demo User",
+      "passwordHash": "$2b$10$jmO3CcNDjiLHcJ0ItzW9UuajM96XT2N6ZUrc3hsfrtMT1Y33J74QG",
+      "apiKey": "$2b$10$JJ/F20Tz6sHFV/UAFPfDr.an29B8S67LxuoUd0K.4upUo6ytyjsES",
+      "apiKeyPlaintext": "tf_tnEolYOtkbQrszIVGQ5ZQgxGBiWU2HTD",
+      "apiKeyCreatedAt": "2025-11-08T22:18:01.057Z",
+      "createdAt": "2025-11-08T22:18:01.057Z"
+    }
+  ]
+}
