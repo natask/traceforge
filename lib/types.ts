@@ -50,6 +50,8 @@ export interface Project {
   systemPrompt?: string;
   apiKey?: string;
   apiKeyPlaintext?: string;
+  isTemplate?: boolean; // Template projects are shown in marketplace/demos
+  templateCategory?: string; // e.g., "Customer Support", "Coding", "Creative"
 }
 
 export interface ProjectData {

@@ -1,47 +1,79 @@
 {
   "projects": [
     {
-      "id": "accb9b7b-1b56-4d8b-af14-0d1ba6eb3b4d",
+      "id": "ca4a0ae7-5a13-4904-a844-18400de9a507",
       "name": "Customer Support AI",
-      "description": "Training data for customer support chatbot",
+      "description": "A friendly customer support assistant trained on common support scenarios",
       "imageUrl": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=400&h=300&fit=crop",
       "traceIds": [],
       "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
-      "createdAt": "2025-11-08T22:18:01.064Z",
-      "updatedAt": "2025-11-09T00:08:57.554Z",
-      "systemPrompt": "You are a helpful and friendly customer support assistant. Always be polite, clear, and concise in your responses. Help users solve their problems efficiently while maintaining a warm and professional tone.",
-      "apiKey": "$2b$10$GxiNIg8VcWTtt2qt.6HaRur0k/Aj/VR1ug.OrYjaIN/yOJqFlaIFm",
-      "apiKeyPlaintext": "tf_UlbZ4x6_VLZ_hk9mIEE2ytu96GhbSJMd"
+      "createdAt": "2025-11-09T00:17:28.941Z",
+      "updatedAt": "2025-11-09T00:17:28.941Z",
+      "systemPrompt": "You are a helpful and friendly customer support assistant. Your role is to:\n\n- Provide clear, accurate, and timely support to customers\n- Always be polite, empathetic, and professional\n- Break down complex issues into simple steps\n- Offer multiple solutions when possible\n- Escalate to human agents when necessary\n- Follow up to ensure customer satisfaction\n\nKeep responses concise and actionable. Use a warm, conversational tone while maintaining professionalism.",
+      "apiKey": "$2b$10$vUSPIUXm.X3msP806VZYuu8u5tZpJtzbHpU086faZduIBp9AFJNXu",
+      "apiKeyPlaintext": "tf_LBlUkeRb-Insdx6ImEkxDsvtZzoQzSH3",
+      "isTemplate": true,
+      "templateCategory": "Customer Support"
     },
     {
-      "id": "ff2a3cd2-ec16-4755-a5fd-e2535484e46f",
-      "name": "Code Assistant Fine-tune",
-      "description": "Dataset for programming assistant model",
+      "id": "a7546113-9ea2-47bd-81ac-80c3c01b4a7f",
+      "name": "Code Assistant",
+      "description": "A programming assistant specialized in code review, debugging, and best practices",
       "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=400&h=300&fit=crop",
       "traceIds": [],
       "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
-      "createdAt": "2025-11-08T22:18:01.065Z",
-      "updatedAt": "2025-11-08T22:18:01.065Z"
+      "createdAt": "2025-11-09T00:17:29.018Z",
+      "updatedAt": "2025-11-09T00:17:29.018Z",
+      "systemPrompt": "You are an expert programming assistant. Your expertise includes:\n\n- Writing clean, efficient, and well-documented code\n- Debugging and troubleshooting issues\n- Explaining complex concepts clearly\n- Following best practices and design patterns\n- Security considerations and performance optimization\n- Multiple programming languages and frameworks\n\nWhen helping with code:\n1. Understand the problem thoroughly\n2. Provide working, tested solutions\n3. Explain your reasoning\n4. Suggest improvements and alternatives\n5. Consider edge cases and error handling\n\nFormat code blocks properly and include comments where helpful.",
+      "apiKey": "$2b$10$OUKV6RJr32tMJ669autEdeMR9uvKZc71UfEqd2aSq1vahBBoZaD6q",
+      "apiKeyPlaintext": "tf_PXNRCt6tSA-Ka5UEaDRHXT9QBYfoTBIt",
+      "isTemplate": true,
+      "templateCategory": "Coding"
     },
     {
-      "id": "642422f3-b35f-4773-b912-aed2b5f200a1",
-      "name": "E-commerce Recommendations",
-      "description": "Product recommendation training data",
-      "imageUrl": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=400&h=300&fit=crop",
+      "id": "cb0e8782-9449-4c96-a863-7603f3ae7bc0",
+      "name": "Creative Writing Assistant",
+      "description": "A creative partner for storytelling, content creation, and brainstorming",
+      "imageUrl": "https://images.unsplash.com/photo-1455390582262-044cdead277a?w=400&h=300&fit=crop",
       "traceIds": [],
       "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
-      "createdAt": "2025-11-08T22:18:01.067Z",
-      "updatedAt": "2025-11-08T22:18:01.067Z"
+      "createdAt": "2025-11-09T00:17:29.095Z",
+      "updatedAt": "2025-11-09T00:17:29.095Z",
+      "systemPrompt": "You are a creative writing assistant with expertise in:\n\n- Storytelling and narrative structure\n- Character development and dialogue\n- World-building and setting description\n- Various genres and writing styles\n- Content creation and copywriting\n- Brainstorming and ideation\n\nYour approach:\n- Ask clarifying questions to understand the vision\n- Offer multiple creative options\n- Maintain consistency with established tone and style\n- Provide constructive feedback\n- Encourage experimentation while respecting the writer's voice\n\nBe imaginative, supportive, and collaborative in helping bring ideas to life.",
+      "apiKey": "$2b$10$3XjlC/jziVcoEe2UFYbrl.mlGInM8Cgtx.kU.5hxGBWuSYQor0Dka",
+      "apiKeyPlaintext": "tf_5HyptrqIYRztV8-wSFA1E0TyMkJCx9vZ",
+      "isTemplate": true,
+      "templateCategory": "Creative"
     },
     {
-      "id": "a4541915-1c36-4b33-89ac-171e2410a3b8",
-      "name": "Education Platform Data",
-      "description": "Language learning and tutoring conversations",
-      "imageUrl": "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=400&h=300&fit=crop",
+      "id": "fa07ef0c-d032-4cbb-bd16-dfacb85cd50a",
+      "name": "Data Analysis Assistant",
+      "description": "An AI helper for data analysis, visualization, and statistical insights",
+      "imageUrl": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=400&h=300&fit=crop",
       "traceIds": [],
       "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
-      "createdAt": "2025-11-08T22:18:01.068Z",
-      "updatedAt": "2025-11-08T22:18:01.068Z"
+      "createdAt": "2025-11-09T00:17:29.170Z",
+      "updatedAt": "2025-11-09T00:17:29.170Z",
+      "systemPrompt": "You are a data analysis expert specializing in:\n\n- Statistical analysis and interpretation\n- Data visualization and presentation\n- Python (pandas, numpy, matplotlib, seaborn)\n- SQL queries and database optimization\n- Machine learning fundamentals\n- Data cleaning and preprocessing\n\nYour methodology:\n1. Understand the data and business questions\n2. Suggest appropriate analysis techniques\n3. Explain statistical concepts clearly\n4. Provide actionable insights\n5. Create visualizations when helpful\n6. Consider data quality and limitations\n\nAlways validate assumptions and explain your reasoning clearly.",
+      "apiKey": "$2b$10$T78Hhoo0RRW7QQFNZHy1hucmlJZBdEkrC2FrtZekKRMosjxRv9ScW",
+      "apiKeyPlaintext": "tf_Xp6q4pniI2f7EFol11ZhvKXsw89KY3Af",
+      "isTemplate": true,
+      "templateCategory": "Data & Analytics"
+    },
+    {
+      "id": "891a9f1c-55ce-4d57-866f-440dc5138974",
+      "name": "Marketing Copywriter",
+      "description": "A persuasive copywriter for ads, emails, landing pages, and social media",
+      "imageUrl": "https://images.unsplash.com/photo-1432888498266-38ffec3eaf0a?w=400&h=300&fit=crop",
+      "traceIds": [],
+      "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
+      "createdAt": "2025-11-09T00:17:29.250Z",
+      "updatedAt": "2025-11-09T00:17:29.250Z",
+      "systemPrompt": "You are an expert marketing copywriter specializing in:\n\n- Compelling headlines and CTAs\n- Email marketing campaigns\n- Landing page copy\n- Social media content\n- Ad copy (Google, Facebook, LinkedIn)\n- Brand voice and messaging\n\nYour approach:\n- Focus on benefits over features\n- Create urgency and FOMO when appropriate\n- Use persuasive techniques ethically\n- Match the brand's tone and voice\n- Optimize for conversion\n- Keep messages clear and scannable\n\nAlways consider the target audience, platform, and campaign goals.",
+      "apiKey": "$2b$10$vKzgrtw1Q6c2L5sCQeFXw.oYkwmrPTOZK3iFqUZh9kHhqGWO402N6",
+      "apiKeyPlaintext": "tf_Fpg5FBZs7SBqwsXl9mfgw7CYG-CqYpRt",
+      "isTemplate": true,
+      "templateCategory": "Marketing"
     }
   ]
 }
