@@ -67,7 +67,7 @@ export default function SettingsPage() {
     "OTEL_METRICS_EXPORTER": "otlp",
     "OTEL_LOGS_EXPORTER": "otlp",
     "OTEL_EXPORTER_OTLP_PROTOCOL": "http/json",
-    "OTEL_EXPORTER_OTLP_ENDPOINT": "${siteUrl}/api/v1/traces",
+    "OTEL_EXPORTER_OTLP_ENDPOINT": "${siteUrl}/api/v1",
     "OTEL_EXPORTER_OTLP_HEADERS": "Authorization=Bearer ${apiKeyPlaintext}"
   }
 }`,
@@ -79,7 +79,7 @@ export default function SettingsPage() {
   "telemetry": {
     "enabled": true,
     "target": "local",
-    "otlpEndpoint": "${siteUrl}/api/v1/traces",
+    "otlpEndpoint": "${siteUrl}/api/v1",
     "otlpProtocol": "http",
     "logPrompts": true,
     "headers": {

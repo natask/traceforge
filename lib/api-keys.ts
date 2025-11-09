@@ -25,8 +25,9 @@ export async function verifyApiKey(apiKey: string, hash: string): Promise<boolea
 }
 
 /**
- * Extract user ID from Authorization header
- * Format: "Bearer tf_xxxxx..."
+ * Extract API key from Authorization header
+ * Format: "Bearer tf_xxxxx..." or "Bearer <any-key>"
+ * Returns the key (even if invalid format) so it can be validated later
  */
 export function extractApiKeyFromHeader(authHeader: string | null): string | null {
   if (!authHeader) return null;
@@ -34,10 +35,7 @@ export function extractApiKeyFromHeader(authHeader: string | null): string | nul
   const parts = authHeader.split(' ');
   if (parts.length !== 2 || parts[0] !== 'Bearer') return null;
 
-  const apiKey = parts[1];
-  if (!apiKey.startsWith('tf_')) return null;
-
-  return apiKey;
+  return parts[1]; // Return the key even if it doesn't start with tf_
 }
 
 /**

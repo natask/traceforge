@@ -8,7 +8,10 @@
       "traceIds": [],
       "ownerId": "c28dd548-5ad7-4b9f-ad2f-9acfc27d23de",
       "createdAt": "2025-11-08T22:18:01.064Z",
-      "updatedAt": "2025-11-08T22:18:01.064Z"
+      "updatedAt": "2025-11-09T00:08:57.554Z",
+      "systemPrompt": "You are a helpful and friendly customer support assistant. Always be polite, clear, and concise in your responses. Help users solve their problems efficiently while maintaining a warm and professional tone.",
+      "apiKey": "$2b$10$GxiNIg8VcWTtt2qt.6HaRur0k/Aj/VR1ug.OrYjaIN/yOJqFlaIFm",
+      "apiKeyPlaintext": "tf_UlbZ4x6_VLZ_hk9mIEE2ytu96GhbSJMd"
     },
     {
       "id": "ff2a3cd2-ec16-4755-a5fd-e2535484e46f",

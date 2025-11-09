@@ -136,7 +136,31 @@ export default function TracesClient() {
                 <div className="space-y-6 text-sm">
                   <div>
                     <p className="font-medium mb-2">
-                      For Claude Code - Copy and paste this into Claude Code:
+                      For Gemini CLI:
+                    </p>
+                    <pre className="bg-muted p-3 rounded-lg overflow-x-auto text-xs">
+{`Please create or update the file ~/.gemini/settings.json with the following content:
+
+{
+  "telemetry": {
+    "enabled": true,
+    "target": "local",
+    "otlpEndpoint": "${siteUrl}/api/v1",
+    "otlpProtocol": "http",
+    "logPrompts": true,
+    "headers": {
+      "Authorization": "Bearer ${apiKey}"
+    }
+  }
+}
+
+After creating this file, the configuration will take effect on the next command.`}
+                    </pre>
+                  </div>
+
+                  <div>
+                    <p className="font-medium mb-2">
+                      For Claude Code:
                     </p>
                     <pre className="bg-muted p-3 rounded-lg overflow-x-auto text-xs">
 {`Please create or update the file C:\\ProgramData\\ClaudeCode\\managed-settings.json with the following content:
@@ -147,36 +171,12 @@ export default function TracesClient() {
     "OTEL_METRICS_EXPORTER": "otlp",
     "OTEL_LOGS_EXPORTER": "otlp",
     "OTEL_EXPORTER_OTLP_PROTOCOL": "http/json",
-    "OTEL_EXPORTER_OTLP_ENDPOINT": "${siteUrl}/api/v1/traces",
+    "OTEL_EXPORTER_OTLP_ENDPOINT": "${siteUrl}/api/v1",
     "OTEL_EXPORTER_OTLP_HEADERS": "Authorization=Bearer ${apiKey}"
   }
 }
 
 After creating this file, please restart Claude Code for the changes to take effect.`}
-                    </pre>
-                  </div>
-
-                  <div>
-                    <p className="font-medium mb-2">
-                      For Gemini CLI - Copy and paste this into Gemini CLI:
-                    </p>
-                    <pre className="bg-muted p-3 rounded-lg overflow-x-auto text-xs">
-{`Please create or update the file ~/.gemini/settings.json with the following content:
-
-{
-  "telemetry": {
-    "enabled": true,
-    "target": "local",
-    "otlpEndpoint": "${siteUrl}/api/v1/traces",
-    "otlpProtocol": "http",
-    "logPrompts": true,
-    "headers": {
-      "Authorization": "Bearer ${apiKey}"
-    }
-  }
-}
-
-After creating this file, the configuration will take effect on the next command.`}
                     </pre>
                   </div>
                 </div>
